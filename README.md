@@ -1,5 +1,9 @@
 # Stock Search and Portfolio Management Platform
 
+<p align="center">
+  <img src="docs/images/project-cover.jpg" alt="Stock Portfolio — full stack platform" width="720" />
+</p>
+
 Full stack web platform for stock search, watchlists, and portfolio management with real time and historical market data.
 
 ## Architecture
